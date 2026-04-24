@@ -1,0 +1,13 @@
+[package]
+name = "ohn-plugin-hello"
+version = "0.1.0"
+edition = "2024"
+
+[package.metadata.hotplug.api_versions]
+OhnUiPlugin = "1.0"
+
+[dependencies]
+ohn-ui-plugin  = { workspace = true }
+hotplug-meta   = { workspace = true }
+inventory      = { workspace = true }
+gpui           = { workspace = true }
